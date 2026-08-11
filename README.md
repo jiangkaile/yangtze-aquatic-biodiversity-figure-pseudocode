@@ -6,8 +6,6 @@ Associated manuscript: *Climate Outweighs Anthropogenic Impacts in Shaping Yangt
 
 This public method-transparency package documents the calculation and plotting workflows that could be traced to existing analysis scripts for the manuscript figures and supplementary figures. It is designed to show how the reported analyses were structured without distributing restricted site-level observations, private filesystem paths, or document-editing utilities.
 
-Chinese guidance is available in [`README_中文.md`](README_中文.md).
-
 ## Important scope statement
 
 The files ending in `.pseudo.R` and `.pseudo.py` are deliberately non-executable pseudocode. They preserve identifiable data flow, model choices, fixed hyperparameters, random seeds, resampling rules, statistical tests, transformation rules, and plotting logic. Undefined helper functions such as `read_authorized_site_table()` represent operations that require the authorized input data described in the documentation.

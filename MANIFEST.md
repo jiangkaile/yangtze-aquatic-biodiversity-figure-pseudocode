@@ -5,7 +5,6 @@ Version 1.0.0, 4 August 2026.
 ## Root files
 
 - `README.md`
-- `README_中文.md`
 - `CHANGELOG.md`
 - `LICENSE.md`
 - `MANIFEST.md`

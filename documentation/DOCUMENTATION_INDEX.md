@@ -3,7 +3,6 @@
 | Document | Purpose |
 |---|---|
 | [`../README.md`](../README.md) | English entry point and scope statement |
-| [`../README_中文.md`](../README_中文.md) | 中文入口与使用说明 |
 | [`PSEUDOCODE_CONVENTIONS.md`](PSEUDOCODE_CONVENTIONS.md) | Meaning and limits of the pseudocode notation |
 | [`FIGURE_CODE_INDEX.md`](FIGURE_CODE_INDEX.md) | Direct mapping from figures to pseudocode files |
 | [`FIGURE_CODE_AUDIT.md`](FIGURE_CODE_AUDIT.md) | Evidence level and unsupported-figure audit |
@@ -15,4 +14,3 @@
 | [`SECURITY_AND_PRIVACY.md`](SECURITY_AND_PRIVACY.md) | Content excluded from the public package |
 | [`CITATION.md`](CITATION.md) | Citation template without an invented DOI |
 | [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md) | Final package quality-control checklist |
-
