@@ -51,7 +51,7 @@ See [`documentation/FIGURE_CODE_AUDIT.md`](documentation/FIGURE_CODE_AUDIT.md) f
 
 ## Reuse and citation
 
-The pseudocode and documentation are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Redistribution and adaptation are permitted with appropriate credit, a link to the license, and an indication of changes. See [`LICENSE.md`](LICENSE.md) and [`documentation/CITATION.md`](documentation/CITATION.md).
+The pseudocode and documentation are licensed under the MIT License. Reuse, modification, and redistribution are permitted provided that the copyright and permission notices are retained. Academic users are also encouraged to cite the package version and associated manuscript. See [`LICENSE.md`](LICENSE.md) and [`documentation/CITATION.md`](documentation/CITATION.md).
 
 ## Contact and data access
 

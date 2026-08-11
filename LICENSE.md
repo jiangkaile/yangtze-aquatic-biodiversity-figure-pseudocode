@@ -1,18 +1,21 @@
-# Creative Commons Attribution 4.0 International
+# MIT License
 
-Copyright (c) 2026 the manuscript authors.
+Copyright (c) 2026 the manuscript authors
 
-Unless otherwise noted, the pseudocode and documentation in this archive are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-You are free to share and adapt the material for any purpose, including commercially, provided that you give appropriate credit, provide a link to the license, and indicate whether changes were made. You may not apply legal or technological restrictions that prevent others from exercising the rights granted by the license.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-License deed: <https://creativecommons.org/licenses/by/4.0/>
-
-Legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>
-
-The license does not apply to third-party material that may be referenced but is not included in this archive. No warranties are given, and other rights such as privacy, publicity, or moral rights may still apply.
-
-## Suggested attribution
-
-Yi et al. (2026), *Figure-analysis pseudocode package for “Climate Outweighs Anthropogenic Impacts in Shaping Yangtze Planktonic and Benthic Biodiversity under Protection Initiative”*, Version 1.0.0, licensed under CC BY 4.0.
-
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

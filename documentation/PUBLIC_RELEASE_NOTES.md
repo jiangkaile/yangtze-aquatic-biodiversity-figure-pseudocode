@@ -26,4 +26,4 @@ The regional climate predictor is named **potential evapotranspiration (PET)** t
 
 ## Redistribution
 
-No raw observations are distributed. The pseudocode and documentation are licensed under CC BY 4.0, which permits sharing and adaptation with attribution, a license link, and an indication of changes. See [`../LICENSE.md`](../LICENSE.md).
+No raw observations are distributed. The pseudocode and documentation are licensed under the MIT License, which permits reuse, modification, and redistribution provided that the copyright and permission notices are retained. See [`../LICENSE.md`](../LICENSE.md).

@@ -16,6 +16,6 @@ Yi et al. (2026). *Figure-analysis pseudocode package for “Climate Outweighs A
 
 ## License
 
-This archive is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Reusers should cite the package version, credit the authors, link to the license, and indicate whether changes were made.
+This archive is licensed under the MIT License. Reusers must retain the copyright and permission notices. Academic users are also encouraged to cite the package version and associated manuscript.
 
 No DOI, repository identifier, or author list is invented in this package. If a permanent archive record supersedes this template, use the archive's canonical citation.

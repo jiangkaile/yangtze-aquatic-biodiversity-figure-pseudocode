@@ -12,11 +12,11 @@
 
 ## Documentation
 
-- [x] English and Chinese README files are present.
+- [x] The English README is present.
 - [x] Figure index, source audit, data dictionary, data requirements, workflow, validation notes, citation guidance, and privacy notes are present.
 - [x] The package is clearly labeled non-executable.
 - [x] No DOI or unavailable data field has been invented.
-- [x] The package license is stated consistently as CC BY 4.0.
+- [x] The package license is stated consistently as MIT.
 
 ## Privacy and file hygiene
 
